@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Person Profile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .image-box {
+      width: 300px;
+      height: 300px;
+      border: 4px solid black;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .image-box img {
+      max-width: 100%;
+      max-height: 100%;
+    }
+    .info {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      font-size: 18px;
+    }
+    .summary {
+      margin-top: 40px;
+      font-size: 18px;
+    }
+    .randomize-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="image-box" id="imageBox">
+      <img id="personImage" src="" alt="Image of person">
+    </div>
+    <div class="info">
+      <div><strong>Name:</strong> <span id="name"></span></div>
+      <div><strong>Gender:</strong> <span id="gender"></span></div>
+      <div><strong>Country:</strong> <span id="country"></span></div>
+      <div><strong>Age:</strong> <span id="age"></span></div>
+      <button class="randomize-btn" onclick="showRandomPerson()">Randomize</button>
+    </div>
+  </div>
+
+  <div class="summary" id="summaryText">
+    <!-- Summary goes here -->
+  </div>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
